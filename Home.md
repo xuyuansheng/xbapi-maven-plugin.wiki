@@ -1,5 +1,7 @@
 使用示例:
+
 1.添加依赖插件
+
 <plugin>
                 <groupId>com.github.xuyuansheng</groupId>
                 <artifactId>xbapi-maven-plugin</artifactId>
@@ -27,7 +29,9 @@
             </plugin>
 
 2.使用过程中可能会用到@Apis注解,此注解获取方式可以让项目依赖这个插件或者自己创建一个@Apis注解.
+
  2.1 使用依赖
+
 <dependencies>
         <dependency>
             <groupId>com.github.xuyuansheng</groupId>
@@ -35,7 +39,9 @@
             <version>1.1</version>
         </dependency>
 </dependencies>
+
  2.2 自己创建注解
+
 package cn.xuxiaobu.doc.apis.annotions;
 import java.lang.annotation.*;
 
